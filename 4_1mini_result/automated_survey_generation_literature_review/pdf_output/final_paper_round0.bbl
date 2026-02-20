@@ -1,0 +1,1004 @@
+%%% -*-BibTeX-*-
+%%% Do NOT edit. File created by BibTeX with style
+%%% ACM-Reference-Format-Journals [18-Jan-2012].
+
+\begin{thebibliography}{65}
+
+%%% ====================================================================
+%%% NOTE TO THE USER: you can override these defaults by providing
+%%% customized versions of any of these macros before the \bibliography
+%%% command.  Each of them MUST provide its own final punctuation,
+%%% except for \shownote{} and \showURL{}.  The latter two
+%%% do not use final punctuation, in order to avoid confusing it with
+%%% the Web address.
+%%%
+%%% To suppress output of a particular field, define its macro to expand
+%%% to an empty string, or better, \unskip, like this:
+%%%
+%%% \newcommand{\showURL}[1]{\unskip}   % LaTeX syntax
+%%%
+%%% \def \showURL #1{\unskip}           % plain TeX syntax
+%%%
+%%% ====================================================================
+
+\ifx \showCODEN    \undefined \def \showCODEN     #1{\unskip}     \fi
+\ifx \showISBNx    \undefined \def \showISBNx     #1{\unskip}     \fi
+\ifx \showISBNxiii \undefined \def \showISBNxiii  #1{\unskip}     \fi
+\ifx \showISSN     \undefined \def \showISSN      #1{\unskip}     \fi
+\ifx \showLCCN     \undefined \def \showLCCN      #1{\unskip}     \fi
+\ifx \shownote     \undefined \def \shownote      #1{#1}          \fi
+\ifx \showarticletitle \undefined \def \showarticletitle #1{#1}   \fi
+\ifx \showURL      \undefined \def \showURL       {\relax}        \fi
+% The following commands are used for tagged output and should be
+% invisible to TeX
+\providecommand\bibfield[2]{#2}
+\providecommand\bibinfo[2]{#2}
+\providecommand\natexlab[1]{#1}
+\providecommand\showeprint[2][]{arXiv:#2}
+
+\bibitem[Acosta et~al\mbox{.}(2022)]%
+        {ref46}
+\bibfield{author}{\bibinfo{person}{J.~N. Acosta}, \bibinfo{person}{G.~J.
+  Falcone}, \bibinfo{person}{P. Rajpurkar}, {and} \bibinfo{person}{E.~J.
+  Topol}.} \bibinfo{year}{2022}\natexlab{}.
+\newblock \showarticletitle{Multimodal biomedical AI}.
+\newblock \bibinfo{journal}{\emph{Nat. Med.}} \bibinfo{volume}{28},
+  \bibinfo{number}{9} (\bibinfo{year}{2022}), \bibinfo{pages}{1773--1784}.
+\newblock
+\href{https://doi.org/10.1038/s41591-022-01981-2}{doi:\nolinkurl{10.1038/s41591-022-01981-2}}
+
+
+\bibitem[Ahmed et~al\mbox{.}(2019)]%
+        {ref17}
+\bibfield{author}{\bibinfo{person}{K. Ahmed} {et~al\mbox{.}}}
+  \bibinfo{year}{2019}\natexlab{}.
+\newblock \showarticletitle{Rice leaf disease detection using machine learning
+  approaches}.
+\newblock \bibinfo{journal}{\emph{bioRxiv}} (\bibinfo{year}{2019}).
+\newblock
+\urldef\tempurl%
+\url{https://www.biorxiv.org/lookup/external-ref?access_num=10.1109/STI47673.2019.9068096&link_type=DOI}
+\showURL{%
+\tempurl}
+
+
+\bibitem[Ali et~al\mbox{.}(2024)]%
+        {ref11}
+\bibfield{author}{\bibinfo{person}{I.~Bel~Hadj Ali}, \bibinfo{person}{H.
+  Souguir}, \bibinfo{person}{M. Melliti}, \bibinfo{person}{M.~V.~T. Mohamed},
+  \bibinfo{person}{M. Ardhaoui}, \bibinfo{person}{K. Ayouni},
+  \bibinfo{person}{S. Haddad-Boubaker}, \bibinfo{person}{Y.~S.~Ben Aoun},
+  \bibinfo{person}{H. Triki}, {and} \bibinfo{person}{I. Guizani}.}
+  \bibinfo{year}{2024}\natexlab{}.
+\newblock \showarticletitle{Rapid detection of SARS-CoV-2 RNA using a one-step
+  fast multiplex RT-PCR coupled to lateral flow immunoassay}.
+\newblock \bibinfo{journal}{\emph{BMC Infectious Diseases}}
+  \bibinfo{volume}{24} (\bibinfo{year}{2024}), \bibinfo{pages}{1417}.
+\newblock
+\href{https://doi.org/10.1186/s12879-024-10296-1}{doi:\nolinkurl{10.1186/s12879-024-10296-1}}
+
+
+\bibitem[Altham et~al\mbox{.}(2024)]%
+        {ref42}
+\bibfield{author}{\bibinfo{person}{C. Altham}, \bibinfo{person}{S.~E. Muir},
+  \bibinfo{person}{M.~J. Roberts}, {and} \bibinfo{person}{C. O’Callaghan}.}
+  \bibinfo{year}{2024}\natexlab{}.
+\newblock \showarticletitle{Machine learning for the detection and diagnosis of
+  cognitive impairment in Parkinson’s disease: What, when and why}.
+\newblock \bibinfo{journal}{\emph{PLOS ONE}} \bibinfo{volume}{19},
+  \bibinfo{number}{1} (\bibinfo{year}{2024}), \bibinfo{pages}{e0303644}.
+\newblock
+\href{https://doi.org/10.1371/journal.pone.0303644}{doi:\nolinkurl{10.1371/journal.pone.0303644}}
+
+
+\bibitem[Au et~al\mbox{.}(2021)]%
+        {ref23}
+\bibfield{author}{\bibinfo{person}{W.~Y. Au}, \bibinfo{person}{P.~P. Cheung},
+  {and} \bibinfo{person}{B.~C. Fielding}.} \bibinfo{year}{2021}\natexlab{}.
+\newblock \showarticletitle{Diagnostic performances of common nucleic acid
+  tests for SARS-CoV-2 in hospitals and clinics: a systematic review and
+  meta-analysis}.
+\newblock \bibinfo{journal}{\emph{Lancet Microbe}} \bibinfo{volume}{2},
+  \bibinfo{number}{10} (\bibinfo{year}{2021}), \bibinfo{pages}{e527--e541}.
+\newblock
+\href{https://doi.org/10.1016/S2666-5247(21)00214-7}{doi:\nolinkurl{10.1016/S2666-5247(21)00214-7}}
+
+
+\bibitem[Azad et~al\mbox{.}(2023)]%
+        {ref61}
+\bibfield{author}{\bibinfo{person}{B. Azad}, \bibinfo{person}{G. Nair}, {and}
+  \bibinfo{person}{C. Langlotz}.} \bibinfo{year}{2023}\natexlab{}.
+\newblock \bibinfo{title}{Foundational Models in Medical Imaging}.
+\newblock \bibinfo{howpublished}{Online}.
+\newblock
+\urldef\tempurl%
+\url{https://www.biorxiv.org/lookup/external-ref?access_num=10.48550/arXiv.2310.18689&link_type=DOI}
+\showURL{%
+\tempurl}
+\newblock
+\shownote{Accessed: 2024-06-01}.
+
+
+\bibitem[Azar et~al\mbox{.}(2023)]%
+        {ref10}
+\bibfield{author}{\bibinfo{person}{A.~Sorayaie Azar}, \bibinfo{person}{A.
+  Naemi}, \bibinfo{person}{S.~Babaei Rikan}, \bibinfo{person}{J.~Bagherzadeh
+  Mohasefi}, \bibinfo{person}{H. Pirnejad}, {and} \bibinfo{person}{U.~K.
+  Wiil}.} \bibinfo{year}{2023}\natexlab{}.
+\newblock \showarticletitle{Monkeypox detection using deep neural networks}.
+\newblock \bibinfo{journal}{\emph{BMC Infectious Diseases}}
+  \bibinfo{volume}{23} (\bibinfo{year}{2023}), \bibinfo{pages}{438}.
+\newblock
+\href{https://doi.org/10.1186/s12879-023-08408-4}{doi:\nolinkurl{10.1186/s12879-023-08408-4}}
+
+
+\bibitem[Bassetti et~al\mbox{.}(2022)]%
+        {ref9}
+\bibfield{author}{\bibinfo{person}{M. Bassetti}, \bibinfo{person}{L. Peghin},
+  {and} \bibinfo{person}{F. Righi}.} \bibinfo{year}{2022}\natexlab{}.
+\newblock \showarticletitle{An update including COVID-19 data}.
+\newblock \bibinfo{journal}{\emph{Journal of Infection}} \bibinfo{volume}{84},
+  \bibinfo{number}{4} (\bibinfo{year}{2022}), \bibinfo{pages}{345--356}.
+\newblock
+\urldef\tempurl%
+\url{https://www.journalofinfection.com/article/S0163-4453(22)00465-0/fulltext}
+\showURL{%
+\tempurl}
+
+
+\bibitem[Broger et~al\mbox{.}(2024)]%
+        {ref24}
+\bibfield{author}{\bibinfo{person}{T. Broger}, \bibinfo{person}{M.~P. Nicol},
+  \bibinfo{person}{M. Mazibuko}, {and} \bibinfo{person}{et al.}}
+  \bibinfo{year}{2024}\natexlab{}.
+\newblock \showarticletitle{Diagnostic yield as an important metric for the
+  evaluation of diagnostic tests for tuberculosis}.
+\newblock \bibinfo{journal}{\emph{Lancet Glob Health}} (\bibinfo{year}{2024}).
+\newblock
+\href{https://doi.org/10.1016/S2214-109X(24)00148-7}{doi:\nolinkurl{10.1016/S2214-109X(24)00148-7}}
+
+
+\bibitem[Cepa et~al\mbox{.}(2023)]%
+        {ref63}
+\bibfield{author}{\bibinfo{person}{B. Cepa}, \bibinfo{person}{W. Wang}, {and}
+  \bibinfo{person}{R. Samala}.} \bibinfo{year}{2023}\natexlab{}.
+\newblock \bibinfo{title}{A Case Study on MRI Image Generation}.
+\newblock \bibinfo{howpublished}{Online}.
+\newblock
+\urldef\tempurl%
+\url{https://www.biorxiv.org/lookup/external-ref?access_num=10.1109/ENBENG58165.2023.10175330&link_type=DOI}
+\showURL{%
+\tempurl}
+\newblock
+\shownote{Accessed: 2024-06-16}.
+
+
+\bibitem[Chen et~al\mbox{.}(2024)]%
+        {ref57}
+\bibfield{author}{\bibinfo{person}{J. Chen}, \bibinfo{person}{Y. Lu},
+  \bibinfo{person}{Q. Yu}, \bibinfo{person}{X. Luo}, \bibinfo{person}{E.
+  Adeli}, \bibinfo{person}{Y. Wang}, \bibinfo{person}{L. Lu},
+  \bibinfo{person}{A.~L. Yuille}, {and} \bibinfo{person}{Y. Zhou}.}
+  \bibinfo{year}{2024}\natexlab{}.
+\newblock \showarticletitle{TransUNet: Rethinking the U-Net architecture design
+  for medical image analysis}.
+\newblock \bibinfo{journal}{\emph{Medical Image Analysis}}
+  \bibinfo{volume}{97}, \bibinfo{number}{Oct. 2024} (\bibinfo{year}{2024}),
+  \bibinfo{pages}{102614}.
+\newblock
+\href{https://doi.org/10.1016/j.media.2024.102614}{doi:\nolinkurl{10.1016/j.media.2024.102614}}
+
+
+\bibitem[Donovan et~al\mbox{.}(2023)]%
+        {ref62}
+\bibfield{author}{\bibinfo{person}{K. Donovan}, \bibinfo{person}{N. Frosst},
+  \bibinfo{person}{P.~A. Monti}, {and} \bibinfo{person}{C. Rudin}.}
+  \bibinfo{year}{2023}\natexlab{}.
+\newblock \bibinfo{title}{Multivariate Residualization in Medical Imaging
+  Analysis}.
+\newblock \bibinfo{howpublished}{Online}.
+\newblock
+\urldef\tempurl%
+\url{https://www.biorxiv.org/content/10.1101/2023.02.15.528657v1}
+\showURL{%
+\tempurl}
+\newblock
+\shownote{Accessed: 2024-06-10}.
+
+
+\bibitem[Drain(2022)]%
+        {ref20}
+\bibfield{author}{\bibinfo{person}{P.~K. Drain}.}
+  \bibinfo{year}{2022}\natexlab{}.
+\newblock \showarticletitle{Rapid Diagnostic Testing for SARS-CoV-2}.
+\newblock \bibinfo{journal}{\emph{New England Journal of Medicine}}
+  \bibinfo{volume}{386}, \bibinfo{number}{3} (\bibinfo{year}{2022}),
+  \bibinfo{pages}{264--272}.
+\newblock
+\href{https://doi.org/10.1056/NEJMcp2117115}{doi:\nolinkurl{10.1056/NEJMcp2117115}}
+
+
+\bibitem[Dumkow et~al\mbox{.}(2021)]%
+        {ref33}
+\bibfield{author}{\bibinfo{person}{L.~E. Dumkow}, \bibinfo{person}{L.~J.
+  Worden}, {and} \bibinfo{person}{S.~N. Rao}.} \bibinfo{year}{2021}\natexlab{}.
+\newblock \showarticletitle{Syndromic diagnostic testing: a new way to approach
+  patient care in the treatment of infectious diseases}.
+\newblock \bibinfo{journal}{\emph{J. Antimicrob. Chemother.}}
+  \bibinfo{volume}{76}, \bibinfo{number}{Suppl. 3} (\bibinfo{year}{2021}),
+  \bibinfo{pages}{iii4--iii11}.
+\newblock
+\href{https://doi.org/10.1093/jac/dkab245}{doi:\nolinkurl{10.1093/jac/dkab245}}
+
+
+\bibitem[Ellenbogen et~al\mbox{.}(2024)]%
+        {ref25}
+\bibfield{author}{\bibinfo{person}{M.~I. Ellenbogen}, \bibinfo{person}{S.~B.
+  Pletcher}, \bibinfo{person}{E. Dejure}, {and} \bibinfo{person}{et al.}}
+  \bibinfo{year}{2024}\natexlab{}.
+\newblock \showarticletitle{Race and Ethnicity and Diagnostic Testing for
+  Common Conditions in the Acute Care Setting}.
+\newblock \bibinfo{journal}{\emph{JAMA Network Open}} \bibinfo{volume}{7},
+  \bibinfo{number}{8} (\bibinfo{year}{2024}), \bibinfo{pages}{e2430306}.
+\newblock
+\urldef\tempurl%
+\url{https://jamanetwork.com/journals/jamanetworkopen/fullarticle/2822867}
+\showURL{%
+\tempurl}
+
+
+\bibitem[Fang et~al\mbox{.}(2022)]%
+        {ref36}
+\bibfield{author}{\bibinfo{person}{F. Fang}, \bibinfo{person}{L. Zhang},
+  \bibinfo{person}{T. Chen}, \bibinfo{person}{W. Liu}, \bibinfo{person}{Y.
+  Yang}, {and} \bibinfo{person}{J. Ma}.} \bibinfo{year}{2022}\natexlab{}.
+\newblock \showarticletitle{Self-Supervised Multi-Modal Hybrid Fusion Network
+  for Brain Tumor Segmentation}.
+\newblock \bibinfo{journal}{\emph{IEEE Journal of Biomedical and Health
+  Informatics}} \bibinfo{volume}{26}, \bibinfo{number}{11}
+  (\bibinfo{year}{2022}), \bibinfo{pages}{5310--5320}.
+\newblock
+\urldef\tempurl%
+\url{https://ieeexplore.ieee.org/document/9529036/}
+\showURL{%
+\tempurl}
+
+
+\bibitem[Grazioli et~al\mbox{.}(2022)]%
+        {ref43}
+\bibfield{author}{\bibinfo{person}{F. Grazioli}, \bibinfo{person}{P. Hall},
+  {and} \bibinfo{person}{J.~C.~D. Houghton}.} \bibinfo{year}{2022}\natexlab{}.
+\newblock \showarticletitle{Microbiome-based disease prediction with multimodal
+  variational information bottleneck}.
+\newblock \bibinfo{journal}{\emph{PLoS Computational Biology}}
+  \bibinfo{volume}{18}, \bibinfo{number}{3} (\bibinfo{year}{2022}),
+  \bibinfo{pages}{e1010050}.
+\newblock
+\urldef\tempurl%
+\url{https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1010050}
+\showURL{%
+\tempurl}
+
+
+\bibitem[Groopman et~al\mbox{.}(2019)]%
+        {ref19}
+\bibfield{author}{\bibinfo{person}{E.~E. Groopman}, \bibinfo{person}{S.
+  Marasa}, \bibinfo{person}{H.~J. Cameron-Christie}, \bibinfo{person}{S.~E.
+  Petrovski}, \bibinfo{person}{A. Aggarwal}, \bibinfo{person}{M.~Hrabe de
+  Angelis}, \bibinfo{person}{T.~R.~K. Ghosh}, \bibinfo{person}{P.~R. Jordan},
+  \bibinfo{person}{S. Lee}, \bibinfo{person}{J.~M. Chen},
+  \bibinfo{person}{D.~M. Velez}, \bibinfo{person}{P.~L. Vivante},
+  \bibinfo{person}{S.~G. Rosset}, \bibinfo{person}{L. Maher},
+  \bibinfo{person}{M.~R. Kiryluk}, \bibinfo{person}{C. Gharavi},
+  \bibinfo{person}{D.~B. Goldstein}, {and} \bibinfo{person}{A. Gharavi}.}
+  \bibinfo{year}{2019}\natexlab{}.
+\newblock \showarticletitle{Diagnostic Utility of Exome Sequencing for Kidney
+  Disease}.
+\newblock \bibinfo{journal}{\emph{New England Journal of Medicine}}
+  \bibinfo{volume}{380}, \bibinfo{number}{2} (\bibinfo{year}{2019}),
+  \bibinfo{pages}{142--151}.
+\newblock
+\href{https://doi.org/10.1056/NEJMoa1806891}{doi:\nolinkurl{10.1056/NEJMoa1806891}}
+
+
+\bibitem[Hwang et~al\mbox{.}(2019)]%
+        {ref4}
+\bibfield{author}{\bibinfo{person}{E.~J. Hwang}, \bibinfo{person}{J.~H. Kim},
+  \bibinfo{person}{K.~H. Jeong}, {and} \bibinfo{person}{et al.}}
+  \bibinfo{year}{2019}\natexlab{}.
+\newblock \showarticletitle{Development and Validation of a Deep
+  Learning--based Automatic Detection Algorithm for Active Pulmonary
+  Tuberculosis on Chest Radiographs}.
+\newblock \bibinfo{journal}{\emph{Clinical Infectious Diseases}}
+  \bibinfo{volume}{69}, \bibinfo{number}{5} (\bibinfo{year}{2019}),
+  \bibinfo{pages}{739--747}.
+\newblock
+\urldef\tempurl%
+\url{https://academic.oup.com/cid/article/69/5/739/5174137}
+\showURL{%
+\tempurl}
+
+
+\bibitem[Jahan et~al\mbox{.}(2025)]%
+        {ref34}
+\bibfield{author}{\bibinfo{person}{S. Jahan}, \bibinfo{person}{M. Khan},
+  \bibinfo{person}{M. Hasan}, \bibinfo{person}{M.~Shamim Kaiser}, {and}
+  \bibinfo{person}{G.~B. Huang}.} \bibinfo{year}{2025}\natexlab{}.
+\newblock \showarticletitle{Federated Explainable AI-Based Alzheimer’s
+  Disease Prediction With Multimodal Data}.
+\newblock \bibinfo{journal}{\emph{IEEE Access}}  \bibinfo{volume}{13}
+  (\bibinfo{year}{2025}), \bibinfo{pages}{43435--43454}.
+\newblock
+\urldef\tempurl%
+\url{https://ieeexplore.ieee.org/document/10909101}
+\showURL{%
+\tempurl}
+
+
+\bibitem[Jayaraman et~al\mbox{.}(2022)]%
+        {ref18}
+\bibfield{author}{\bibinfo{person}{A.~G. Jayaraman}, \bibinfo{person}{S.
+  Thomas}, {and} \bibinfo{person}{R. Roy}.} \bibinfo{year}{2022}\natexlab{}.
+\newblock \bibinfo{title}{Towards Cloud-Native, Machine Learning-Based
+  Detection of Plant Diseases}.
+\newblock \bibinfo{howpublished}{Online}.
+\newblock
+\urldef\tempurl%
+\url{https://www.biorxiv.org/content/10.1101/2022.12.15.520316v1.full-text}
+\showURL{%
+\tempurl}
+\newblock
+\shownote{Accessed: 2024-06-01}.
+
+
+\bibitem[Kapoor(2018)]%
+        {ref65}
+\bibfield{author}{\bibinfo{person}{B.~S. Kapoor}.}
+  \bibinfo{year}{2018}\natexlab{}.
+\newblock \showarticletitle{Management of biliary strictures: State-of-the-art
+  review}.
+\newblock \bibinfo{journal}{\emph{Radiology}} \bibinfo{volume}{288},
+  \bibinfo{number}{2} (\bibinfo{year}{2018}), \bibinfo{pages}{345--361}.
+\newblock
+\href{https://doi.org/10.1148/radiol.2018172424}{doi:\nolinkurl{10.1148/radiol.2018172424}}
+
+
+\bibitem[Kennedy and et~al.(2023)]%
+        {ref2}
+\bibfield{author}{\bibinfo{person}{R.~B. Kennedy} {and} \bibinfo{person}{et
+  al.}} \bibinfo{year}{2023}\natexlab{}.
+\newblock \showarticletitle{Immunological signature in human cases of monkeypox
+  infection in 2022 outbreak: an observational study}.
+\newblock \bibinfo{journal}{\emph{The Lancet Infectious Diseases}}
+  \bibinfo{volume}{23}, \bibinfo{number}{2} (\bibinfo{year}{2023}),
+  \bibinfo{pages}{183--192}.
+\newblock
+\urldef\tempurl%
+\url{https://www.thelancet.com/journals/laninf/article/PIIS1473-3099(22)00691-0/fulltext}
+\showURL{%
+\tempurl}
+
+
+\bibitem[Kumar et~al\mbox{.}(2023)]%
+        {ref15}
+\bibfield{author}{\bibinfo{person}{Y. Kumar}, \bibinfo{person}{A. Koul},
+  \bibinfo{person}{R. Singla}, {and} \bibinfo{person}{M.~F. Ijaz}.}
+  \bibinfo{year}{2023}\natexlab{}.
+\newblock \showarticletitle{Artificial intelligence in disease diagnosis: a
+  systematic literature review, synthesizing framework and future research
+  agenda}.
+\newblock \bibinfo{journal}{\emph{J. Ambient Intell. Humaniz. Comput.}}
+  \bibinfo{volume}{14} (\bibinfo{year}{2023}), \bibinfo{pages}{8459--8486}.
+\newblock
+\href{https://doi.org/10.1007/s12652-021-03612-z}{doi:\nolinkurl{10.1007/s12652-021-03612-z}}
+
+
+\bibitem[Lee et~al\mbox{.}(2023)]%
+        {ref56}
+\bibfield{author}{\bibinfo{person}{S. Lee}, \bibinfo{person}{C.~Y. Lee}, {and}
+  \bibinfo{person}{Y.~J. Kim}.} \bibinfo{year}{2023}\natexlab{}.
+\newblock \showarticletitle{Feasibility of UTE-MRI-based radiomics model for
+  prediction of histopathologic subtype of lung adenocarcinoma: in comparison
+  with CT-based radiomics model}.
+\newblock \bibinfo{journal}{\emph{European Radiology}} \bibinfo{volume}{33},
+  \bibinfo{number}{6} (\bibinfo{year}{2023}), \bibinfo{pages}{3422--3430}.
+\newblock
+\href{https://doi.org/10.1007/s00330-023-10533-7}{doi:\nolinkurl{10.1007/s00330-023-10533-7}}
+
+
+\bibitem[Lewnard et~al\mbox{.}(2023)]%
+        {ref3}
+\bibfield{author}{\bibinfo{person}{J.~A. Lewnard} {et~al\mbox{.}}}
+  \bibinfo{year}{2023}\natexlab{}.
+\newblock \showarticletitle{Effectiveness of nirmatrelvir–ritonavir in
+  preventing hospital admissions and death in people with COVID-19 in an
+  outpatient setting}.
+\newblock \bibinfo{journal}{\emph{The Lancet Infectious Diseases}}
+  \bibinfo{volume}{23}, \bibinfo{number}{3} (\bibinfo{year}{2023}),
+  \bibinfo{pages}{292--302}.
+\newblock
+\urldef\tempurl%
+\url{https://www.thelancet.com/journals/laninf/article/PIIS1473-3099(23)00118-4/fulltext}
+\showURL{%
+\tempurl}
+
+
+\bibitem[Maitre et~al\mbox{.}(2013)]%
+        {ref40}
+\bibfield{author}{\bibinfo{person}{J. Maitre}, \bibinfo{person}{T.~S. Rabett},
+  {and} \bibinfo{person}{B.~A. Morris}.} \bibinfo{year}{2013}\natexlab{}.
+\newblock \showarticletitle{Non-Invasive Screening Tools for Down's Syndrome}.
+\newblock \bibinfo{journal}{\emph{Diagnostics}} \bibinfo{volume}{3},
+  \bibinfo{number}{3} (\bibinfo{year}{2013}), \bibinfo{pages}{291}.
+\newblock
+\urldef\tempurl%
+\url{https://www.mdpi.com/2075-4418/3/3/291/pdf}
+\showURL{%
+\tempurl}
+
+
+\bibitem[Malik et~al\mbox{.}(2024)]%
+        {ref44}
+\bibfield{author}{\bibinfo{person}{H. Malik}, \bibinfo{person}{K.~K. Singh},
+  \bibinfo{person}{A. Sharma}, {and} \bibinfo{person}{M. Singh}.}
+  \bibinfo{year}{2024}\natexlab{}.
+\newblock \showarticletitle{Multi-modal deep learning methods for
+  classification of chest diseases using chest X-rays, CT scans, and cough
+  sounds}.
+\newblock \bibinfo{journal}{\emph{PLOS ONE}} \bibinfo{volume}{19},
+  \bibinfo{number}{8} (\bibinfo{year}{2024}), \bibinfo{pages}{e0296352}.
+\newblock
+\urldef\tempurl%
+\url{https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0296352}
+\showURL{%
+\tempurl}
+
+
+\bibitem[Minyilu et~al\mbox{.}(2024)]%
+        {ref45}
+\bibfield{author}{\bibinfo{person}{Y. Minyilu}, \bibinfo{person}{M. Abebe},
+  {and} \bibinfo{person}{M. Meshesha}.} \bibinfo{year}{2024}\natexlab{}.
+\newblock \bibinfo{title}{Applying Multimodal Data Fusion based on Deep
+  Learning Methods for the Diagnoses of Neglected Tropical Diseases: A
+  Systematic Review}.
+\newblock \bibinfo{howpublished}{Online}.
+\newblock
+\urldef\tempurl%
+\url{https://www.medrxiv.org/content/10.1101/2024.01.07.24300957v1.full-text}
+\showURL{%
+\tempurl}
+\newblock
+\shownote{Accessed: 2024-06-07}.
+
+
+\bibitem[Moeskops et~al\mbox{.}(2016)]%
+        {ref52}
+\bibfield{author}{\bibinfo{person}{P. Moeskops}, \bibinfo{person}{J.~M.
+  Wolterink}, \bibinfo{person}{J.~P. de Jongh}, \bibinfo{person}{F.~P. J.~G.
+  Witkamp}, \bibinfo{person}{C.~I. Sánchez}, {and} \bibinfo{person}{I.
+  Isgum}.} \bibinfo{year}{2016}\natexlab{}.
+\newblock \showarticletitle{Automatic Segmentation of MR Brain Images With a
+  Convolutional Neural Network}.
+\newblock \bibinfo{journal}{\emph{IEEE Transactions on Medical Imaging}}
+  \bibinfo{volume}{35}, \bibinfo{number}{5} (\bibinfo{year}{2016}),
+  \bibinfo{pages}{1252--1261}.
+\newblock
+\urldef\tempurl%
+\url{https://ieeexplore.ieee.org/document/7444155}
+\showURL{%
+\tempurl}
+
+
+\bibitem[Mummy et~al\mbox{.}(2022)]%
+        {ref50}
+\bibfield{author}{\bibinfo{person}{D.~G. Mummy}, \bibinfo{person}{E.~E.
+  Sarpong}, \bibinfo{person}{P.~C. McNulty}, {et~al\mbox{.}}}
+  \bibinfo{year}{2022}\natexlab{}.
+\newblock \showarticletitle{Mucus Plugs in Asthma at CT Associated with
+  Regional Lung Dysfunction}.
+\newblock \bibinfo{journal}{\emph{Radiology}} \bibinfo{volume}{303},
+  \bibinfo{number}{1} (\bibinfo{year}{2022}), \bibinfo{pages}{91--99}.
+\newblock
+\href{https://doi.org/10.1148/radiol.2021204616}{doi:\nolinkurl{10.1148/radiol.2021204616}}
+
+
+\bibitem[Nardo et~al\mbox{.}(2023)]%
+        {ref13}
+\bibfield{author}{\bibinfo{person}{P.~De Nardo}, \bibinfo{person}{M. Tebon},
+  {and} \bibinfo{person}{E. Tacconelli}.} \bibinfo{year}{2023}\natexlab{}.
+\newblock \showarticletitle{Diagnostic Accuracy of a Rapid SARS-CoV-2 Antigen
+  Test Among People Experiencing Homelessness: A Prospective Cohort and
+  Implementation Study}.
+\newblock \bibinfo{journal}{\emph{Infectious Diseases and Therapy}}
+  \bibinfo{volume}{12}, \bibinfo{number}{4} (\bibinfo{year}{2023}),
+  \bibinfo{pages}{1073--1082}.
+\newblock
+\urldef\tempurl%
+\url{https://link.springer.com/article/10.1007/s40121-023-00756-2}
+\showURL{%
+\tempurl}
+
+
+\bibitem[Nasser and Alaa(2022)]%
+        {ref28}
+\bibfield{author}{\bibinfo{person}{M. Nasser} {and} \bibinfo{person}{U. Alaa}.}
+  \bibinfo{year}{2022}\natexlab{}.
+\newblock \showarticletitle{Deep Learning Based Methods for Breast Cancer
+  Diagnosis: A Systematic Review and Future Direction}.
+\newblock \bibinfo{journal}{\emph{Diagnostics}} \bibinfo{volume}{12},
+  \bibinfo{number}{5} (\bibinfo{year}{2022}), \bibinfo{pages}{1204}.
+\newblock
+\urldef\tempurl%
+\url{https://www.mdpi.com/2075-4418/12/5/1204}
+\showURL{%
+\tempurl}
+
+
+\bibitem[Nassiri and et~al.(2023)]%
+        {ref27}
+\bibfield{author}{\bibinfo{person}{S.~Farshad Nassiri} {and}
+  \bibinfo{person}{et al.}} \bibinfo{year}{2023}\natexlab{}.
+\newblock \showarticletitle{Oncolytic DNX-2401 virotherapy plus pembrolizumab
+  in recurrent glioblastoma: a phase 1/2 trial}.
+\newblock \bibinfo{journal}{\emph{Nature Medicine}} \bibinfo{volume}{29},
+  \bibinfo{number}{6} (\bibinfo{year}{2023}), \bibinfo{pages}{1089--1098}.
+\newblock
+\href{https://doi.org/10.1038/s41591-023-02273-x}{doi:\nolinkurl{10.1038/s41591-023-02273-x}}
+
+
+\bibitem[O’Brien et~al\mbox{.}(2019)]%
+        {ref41}
+\bibfield{author}{\bibinfo{person}{O. O’Brien} {et~al\mbox{.}}}
+  \bibinfo{year}{2019}\natexlab{}.
+\newblock \showarticletitle{Cost-Efficient and Easy to Perform PCR-Based Assay
+  to Detect METex14 Skipping Mutations as a Diagnostic Tool for Non-Small Cell
+  Lung Cancer}.
+\newblock \bibinfo{journal}{\emph{Diagnostics}} \bibinfo{volume}{9},
+  \bibinfo{number}{1} (\bibinfo{year}{2019}), \bibinfo{pages}{13}.
+\newblock
+\urldef\tempurl%
+\url{https://www.mdpi.com/2075-4418/9/1/13/pdf}
+\showURL{%
+\tempurl}
+
+
+\bibitem[Paranos et~al\mbox{.}(2024)]%
+        {ref12}
+\bibfield{author}{\bibinfo{person}{P. Paranos}, \bibinfo{person}{S. Pournaras},
+  {and} \bibinfo{person}{J. Meletiadis}.} \bibinfo{year}{2024}\natexlab{}.
+\newblock \showarticletitle{Detection of Phage’s Lytic Activity Against
+  Carbapenemase-Producing Klebsiella pneumoniae Isolates Using a
+  High-Throughput Microbroth Growth Inhibition Assay}.
+\newblock \bibinfo{journal}{\emph{Infectious Diseases and Therapy}}
+  \bibinfo{volume}{14}, \bibinfo{number}{1} (\bibinfo{year}{2024}),
+  \bibinfo{pages}{217--228}.
+\newblock
+\href{https://doi.org/10.1007/s40121-024-00793-x}{doi:\nolinkurl{10.1007/s40121-024-00793-x}}
+
+
+\bibitem[Park et~al\mbox{.}(2023)]%
+        {ref54}
+\bibfield{author}{\bibinfo{person}{J.~E. Park}, \bibinfo{person}{H.~S. Kim},
+  {and} \bibinfo{person}{J.~H. Kim}.} \bibinfo{year}{2023}\natexlab{}.
+\newblock \showarticletitle{Prediction of pseudoprogression in post-treatment
+  glioblastoma using dynamic susceptibility contrast-derived oxygenation and
+  microvascular transit time heterogeneity measures}.
+\newblock \bibinfo{journal}{\emph{European Radiology}} \bibinfo{volume}{33},
+  \bibinfo{number}{6} (\bibinfo{year}{2023}), \bibinfo{pages}{3061--3073}.
+\newblock
+\href{https://doi.org/10.1007/s00330-023-10532-5}{doi:\nolinkurl{10.1007/s00330-023-10532-5}}
+
+
+\bibitem[Peeling et~al\mbox{.}(2022)]%
+        {ref22}
+\bibfield{author}{\bibinfo{person}{R.~W. Peeling}, \bibinfo{person}{D.~L.
+  Heymann}, \bibinfo{person}{Y.~Y. Teo}, {and} \bibinfo{person}{P.~J. Garcia}.}
+  \bibinfo{year}{2022}\natexlab{}.
+\newblock \showarticletitle{Diagnostics for COVID-19: moving from pandemic
+  response to control}.
+\newblock \bibinfo{journal}{\emph{Lancet}} \bibinfo{volume}{399},
+  \bibinfo{number}{10326} (\bibinfo{year}{2022}), \bibinfo{pages}{757--768}.
+\newblock
+\href{https://doi.org/10.1016/S0140-6736(21)02346-1}{doi:\nolinkurl{10.1016/S0140-6736(21)02346-1}}
+
+
+\bibitem[Posey et~al\mbox{.}(2016)]%
+        {ref31}
+\bibfield{author}{\bibinfo{person}{J.~E. Posey}, \bibinfo{person}{J.~A.
+  Rosenfeld}, \bibinfo{person}{R.~A. James}, \bibinfo{person}{M. Bainbridge},
+  \bibinfo{person}{Z. Niu}, \bibinfo{person}{X. Wang}, \bibinfo{person}{S.
+  Dhar}, \bibinfo{person}{J.~R. Funke}, \bibinfo{person}{H.~J. Martin},
+  \bibinfo{person}{S.~A. Braxton}, \bibinfo{person}{F. Wang},
+  \bibinfo{person}{J. Manale}, \bibinfo{person}{D.~B. Romberg},
+  \bibinfo{person}{V.~J. Snyder}, \bibinfo{person}{N.~J. LePichon},
+  \bibinfo{person}{J.~R. Innes}, \bibinfo{person}{E.~H. Lippmann},
+  \bibinfo{person}{N. Lilienfeld}, \bibinfo{person}{N.~T. Engelstad},
+  \bibinfo{person}{M.~C. Fagerstrom}, \bibinfo{person}{A.~B. Schmidt},
+  \bibinfo{person}{P.~E. Freeman}, \bibinfo{person}{E.~M. Zdeblick},
+  \bibinfo{person}{T.~H. McLaughlin}, \bibinfo{person}{M.~H. Fairbrother},
+  \bibinfo{person}{C.~M. Bliss}, \bibinfo{person}{G.~M. Jensen}, {and}
+  \bibinfo{person}{M.~J. Hamosh}.} \bibinfo{year}{2016}\natexlab{}.
+\newblock \showarticletitle{Molecular diagnostic experience of whole-exome
+  sequencing in adult patients}.
+\newblock \bibinfo{journal}{\emph{Genet. Med.}} \bibinfo{volume}{18},
+  \bibinfo{number}{7} (\bibinfo{year}{2016}), \bibinfo{pages}{678--685}.
+\newblock
+\href{https://doi.org/10.1038/gim.2015.142}{doi:\nolinkurl{10.1038/gim.2015.142}}
+
+
+\bibitem[Potapova(2013)]%
+        {ref39}
+\bibfield{author}{\bibinfo{person}{I. Potapova}.}
+  \bibinfo{year}{2013}\natexlab{}.
+\newblock \showarticletitle{Functional Imaging in Diagnostic of Orthopedic
+  Implant-Associated Infections}.
+\newblock \bibinfo{journal}{\emph{Diagnostics}} \bibinfo{volume}{3},
+  \bibinfo{number}{3} (\bibinfo{year}{2013}), \bibinfo{pages}{356}.
+\newblock
+\urldef\tempurl%
+\url{https://www.mdpi.com/2075-4418/3/3/356/pdf}
+\showURL{%
+\tempurl}
+
+
+\bibitem[Reta(2020)]%
+        {ref32}
+\bibfield{author}{\bibinfo{person}{D.~H. Reta}.}
+  \bibinfo{year}{2020}\natexlab{}.
+\newblock \showarticletitle{Molecular and immunological diagnostic techniques
+  of medical viruses}.
+\newblock \bibinfo{journal}{\emph{International Journal of Microbiology}}
+  \bibinfo{volume}{2020} (\bibinfo{year}{2020}), \bibinfo{pages}{10}.
+\newblock
+\href{https://doi.org/10.1155/2020/8832728}{doi:\nolinkurl{10.1155/2020/8832728}}
+
+
+\bibitem[R{\o}nning et~al\mbox{.}(2025)]%
+        {ref58}
+\bibfield{author}{\bibinfo{person}{M. R{\o}nning}, \bibinfo{person}{E.
+  Johansen}, {and} \bibinfo{person}{A. Rusandu}.}
+  \bibinfo{year}{2025}\natexlab{}.
+\newblock \showarticletitle{Photon-counting CT versus energy-integrating
+  detectors for cardiac imaging: a systematic review of evidence from in vivo
+  human studies on image quality and radiation dose}.
+\newblock \bibinfo{journal}{\emph{BMC Medical Imaging}} \bibinfo{volume}{25},
+  \bibinfo{number}{295} (\bibinfo{year}{2025}).
+\newblock
+\href{https://doi.org/10.1186/s12880-025-00529-1}{doi:\nolinkurl{10.1186/s12880-025-00529-1}}
+
+
+\bibitem[Sachs et~al\mbox{.}(2020)]%
+        {ref49}
+\bibfield{author}{\bibinfo{person}{J.~R. Sachs}, \bibinfo{person}{L.~F. Arva},
+  {and} \bibinfo{person}{J.~E. Shatzkes}.} \bibinfo{year}{2020}\natexlab{}.
+\newblock \showarticletitle{COVID-19–associated Leukoencephalopathy}.
+\newblock \bibinfo{journal}{\emph{Radiology}} \bibinfo{volume}{297},
+  \bibinfo{number}{1} (\bibinfo{year}{2020}), \bibinfo{pages}{E223--E225}.
+\newblock
+\href{https://doi.org/10.1148/radiol.2020201753}{doi:\nolinkurl{10.1148/radiol.2020201753}}
+
+
+\bibitem[Saito et~al\mbox{.}(2023)]%
+        {ref1}
+\bibfield{author}{\bibinfo{person}{H. Saito} {et~al\mbox{.}}}
+  \bibinfo{year}{2023}\natexlab{}.
+\newblock \showarticletitle{International platform trials: as diseases cross
+  borders, so must research}.
+\newblock \bibinfo{journal}{\emph{The Lancet Infectious Diseases}}
+  \bibinfo{volume}{23}, \bibinfo{number}{7} (\bibinfo{year}{2023}),
+  \bibinfo{pages}{e213--e219}.
+\newblock
+\urldef\tempurl%
+\url{https://www.thelancet.com/journals/laninf/article/PIIS1473-3099(23)00193-7/fulltext}
+\showURL{%
+\tempurl}
+
+
+\bibitem[Sasso et~al\mbox{.}(2023)]%
+        {ref29}
+\bibfield{author}{\bibinfo{person}{G.~Lo Sasso}, \bibinfo{person}{F. Crimi},
+  {and} \bibinfo{person}{S. Toschi}.} \bibinfo{year}{2023}\natexlab{}.
+\newblock \showarticletitle{New Trends and Advances in MRI and PET Hybrid
+  Imaging in Diagnostics}.
+\newblock \bibinfo{journal}{\emph{Diagnostics}} \bibinfo{volume}{13},
+  \bibinfo{number}{2} (\bibinfo{year}{2023}), \bibinfo{pages}{289}.
+\newblock
+\urldef\tempurl%
+\url{https://www.mdpi.com/2075-4418/13/2/289}
+\showURL{%
+\tempurl}
+
+
+\bibitem[Shi et~al\mbox{.}(2022)]%
+        {ref30}
+\bibfield{author}{\bibinfo{person}{Y. Shi} {et~al\mbox{.}}}
+  \bibinfo{year}{2022}\natexlab{}.
+\newblock \showarticletitle{Implementation Science: Bridging the Gap between
+  Point-of-Care Diagnostics Research and Practice}.
+\newblock \bibinfo{journal}{\emph{Diagnostics}} \bibinfo{volume}{12},
+  \bibinfo{number}{7} (\bibinfo{year}{2022}), \bibinfo{pages}{1648}.
+\newblock
+\urldef\tempurl%
+\url{https://www.mdpi.com/2075-4418/12/7/1648}
+\showURL{%
+\tempurl}
+
+
+\bibitem[Shuren and Stenzel(2020)]%
+        {ref21}
+\bibfield{author}{\bibinfo{person}{J. Shuren} {and} \bibinfo{person}{T.
+  Stenzel}.} \bibinfo{year}{2020}\natexlab{}.
+\newblock \showarticletitle{Covid-19 Molecular Diagnostic Testing — Lessons
+  Learned}.
+\newblock \bibinfo{journal}{\emph{New England Journal of Medicine}}
+  \bibinfo{volume}{383}, \bibinfo{number}{17} (\bibinfo{year}{2020}),
+  \bibinfo{pages}{e97}.
+\newblock
+\href{https://doi.org/10.1056/NEJMp2023830}{doi:\nolinkurl{10.1056/NEJMp2023830}}
+
+
+\bibitem[Shurrab et~al\mbox{.}(2024)]%
+        {ref38}
+\bibfield{author}{\bibinfo{person}{S. Shurrab}, \bibinfo{person}{R. Omar},
+  {and} \bibinfo{person}{H. Daoud}.} \bibinfo{year}{2024}\natexlab{}.
+\newblock \showarticletitle{Multimodal Machine Learning for Stroke Prognosis
+  and Diagnosis}.
+\newblock \bibinfo{journal}{\emph{IEEE Journal of Biomedical and Health
+  Informatics}} \bibinfo{volume}{28}, \bibinfo{number}{11} (\bibinfo{date}{Nov}
+  \bibinfo{year}{2024}).
+\newblock
+\urldef\tempurl%
+\url{https://ieeexplore.ieee.org/document/10643640/}
+\showURL{%
+\tempurl}
+
+
+\bibitem[Sundermann et~al\mbox{.}(2022)]%
+        {ref5}
+\bibfield{author}{\bibinfo{person}{A.~J. Sundermann}, \bibinfo{person}{N.~R.
+  Cummings}, \bibinfo{person}{M.~E. Sexton}, {and} \bibinfo{person}{et al.}}
+  \bibinfo{year}{2022}\natexlab{}.
+\newblock \showarticletitle{Whole-Genome Sequencing Surveillance and Machine
+  Learning of the Electronic Health Record for Enhanced Healthcare Outbreak
+  Detection}.
+\newblock \bibinfo{journal}{\emph{Clinical Infectious Diseases}}
+  \bibinfo{volume}{75}, \bibinfo{number}{3} (\bibinfo{year}{2022}),
+  \bibinfo{pages}{476--485}.
+\newblock
+\urldef\tempurl%
+\url{https://academic.oup.com/cid/article/75/3/476/6425830}
+\showURL{%
+\tempurl}
+
+
+\bibitem[Tajbakhsh et~al\mbox{.}(2016)]%
+        {ref51}
+\bibfield{author}{\bibinfo{person}{N. Tajbakhsh}, \bibinfo{person}{M.~T.
+  Nguyen}, \bibinfo{person}{Y.~S.~I. Avila}, {and} \bibinfo{person}{J.~Y.
+  Shin}.} \bibinfo{year}{2016}\natexlab{}.
+\newblock \showarticletitle{Convolutional Neural Networks for Medical Image
+  Analysis: Full Training or Fine Tuning?}
+\newblock \bibinfo{journal}{\emph{IEEE Transactions on Medical Imaging}}
+  \bibinfo{volume}{35}, \bibinfo{number}{5} (\bibinfo{year}{2016}),
+  \bibinfo{pages}{1299--1312}.
+\newblock
+\urldef\tempurl%
+\url{https://ieeexplore.ieee.org/document/7426826}
+\showURL{%
+\tempurl}
+
+
+\bibitem[Theodosiou et~al\mbox{.}(2023)]%
+        {ref8}
+\bibfield{author}{\bibinfo{person}{A.~A. Theodosiou} {et~al\mbox{.}}}
+  \bibinfo{year}{2023}\natexlab{}.
+\newblock \showarticletitle{Artificial intelligence, machine learning and deep
+  learning}.
+\newblock \bibinfo{journal}{\emph{Journal of Infection}} \bibinfo{volume}{87},
+  \bibinfo{number}{6} (\bibinfo{year}{2023}), \bibinfo{pages}{661--675}.
+\newblock
+\urldef\tempurl%
+\url{https://www.journalofinfection.com/article/S0163-4453(23)00379-1/fulltext}
+\showURL{%
+\tempurl}
+
+
+\bibitem[Venugopalan et~al\mbox{.}(2021)]%
+        {ref47}
+\bibfield{author}{\bibinfo{person}{J. Venugopalan}, \bibinfo{person}{L. Tong},
+  \bibinfo{person}{H.~R. Hassanzadeh}, {and} \bibinfo{person}{M.~D. Wang}.}
+  \bibinfo{year}{2021}\natexlab{}.
+\newblock \showarticletitle{Multimodal deep learning models for early detection
+  of Alzheimer’s disease stage}.
+\newblock \bibinfo{journal}{\emph{Scientific Reports}}  \bibinfo{volume}{11}
+  (\bibinfo{year}{2021}), \bibinfo{pages}{3254}.
+\newblock
+\href{https://doi.org/10.1038/s41598-020-74399-w}{doi:\nolinkurl{10.1038/s41598-020-74399-w}}
+
+
+\bibitem[Wang(2018)]%
+        {ref53}
+\bibfield{author}{\bibinfo{person}{G. Wang}.} \bibinfo{year}{2018}\natexlab{}.
+\newblock \showarticletitle{Image Reconstruction is a New Frontier of Machine
+  Learning}.
+\newblock \bibinfo{journal}{\emph{IEEE Transactions on Medical Imaging}}
+  \bibinfo{volume}{37}, \bibinfo{number}{6} (\bibinfo{year}{2018}),
+  \bibinfo{pages}{1289--1296}.
+\newblock
+\urldef\tempurl%
+\url{https://ieeexplore.ieee.org/document/8359079}
+\showURL{%
+\tempurl}
+
+
+\bibitem[Wang et~al\mbox{.}(2025)]%
+        {ref60}
+\bibfield{author}{\bibinfo{person}{Y. Wang}, \bibinfo{person}{H. Zhao},
+  \bibinfo{person}{Z. Lyu}, \bibinfo{person}{L. Zhang}, \bibinfo{person}{W.
+  Han}, \bibinfo{person}{Z. Wang}, \bibinfo{person}{J. Wang},
+  \bibinfo{person}{X. Zhang}, \bibinfo{person}{S. Guo}, \bibinfo{person}{P.
+  Fu}, {and} \bibinfo{person}{C. Zhao}.} \bibinfo{year}{2025}\natexlab{}.
+\newblock \showarticletitle{The value of habitat analysis based on 18
+  F-PSMA-1007 PET/CT images for prostate cancer risk grading}.
+\newblock \bibinfo{journal}{\emph{BMC Medical Imaging}} \bibinfo{volume}{25},
+  \bibinfo{number}{293} (\bibinfo{year}{2025}).
+\newblock
+\href{https://doi.org/10.1186/s12880-025-00527-3}{doi:\nolinkurl{10.1186/s12880-025-00527-3}}
+
+
+\bibitem[Wegrzyn et~al\mbox{.}(2023)]%
+        {ref6}
+\bibfield{author}{\bibinfo{person}{R.~D. Wegrzyn}, \bibinfo{person}{F.~M.
+  Hall}, \bibinfo{person}{N. Liu}, {and} \bibinfo{person}{et al.}}
+  \bibinfo{year}{2023}\natexlab{}.
+\newblock \showarticletitle{Early Detection of Severe Acute Respiratory
+  Syndrome Coronavirus 2 Variants Using Traveler-based Genomic Surveillance at
+  4 US Airports, September 2021–January 2022}.
+\newblock \bibinfo{journal}{\emph{Clinical Infectious Diseases}}
+  \bibinfo{volume}{76}, \bibinfo{number}{3} (\bibinfo{year}{2023}),
+  \bibinfo{pages}{e540--e547}.
+\newblock
+\urldef\tempurl%
+\url{https://academic.oup.com/cid/article/76/3/e540/6605116}
+\showURL{%
+\tempurl}
+
+
+\bibitem[Xie et~al\mbox{.}(2023)]%
+        {ref55}
+\bibfield{author}{\bibinfo{person}{L. Xie}, \bibinfo{person}{X. Dou}, {and}
+  \bibinfo{person}{W. Tian}.} \bibinfo{year}{2023}\natexlab{}.
+\newblock \showarticletitle{Deep learning–based identification of spine
+  growth potential on EOS radiographs}.
+\newblock \bibinfo{journal}{\emph{European Radiology}} \bibinfo{volume}{33},
+  \bibinfo{number}{6} (\bibinfo{year}{2023}), \bibinfo{pages}{2849--2860}.
+\newblock
+\href{https://doi.org/10.1007/s00330-023-10531-6}{doi:\nolinkurl{10.1007/s00330-023-10531-6}}
+
+
+\bibitem[Xu et~al\mbox{.}(2023)]%
+        {ref14}
+\bibfield{author}{\bibinfo{person}{J. Xu}, \bibinfo{person}{P. Zhou}, {and}
+  \bibinfo{person}{J. He}.} \bibinfo{year}{2023}\natexlab{}.
+\newblock \showarticletitle{Utilizing Metagenomic Next-Generation Sequencing
+  (mNGS) for Rapid Pathogen Identification and to Inform Clinical
+  Decision-Making: Results from a Large Real-World Cohort}.
+\newblock \bibinfo{journal}{\emph{Infectious Diseases and Therapy}}
+  \bibinfo{volume}{12}, \bibinfo{number}{4} (\bibinfo{year}{2023}),
+  \bibinfo{pages}{1175--1187}.
+\newblock
+\href{https://doi.org/10.1007/s40121-023-00759-z}{doi:\nolinkurl{10.1007/s40121-023-00759-z}}
+
+
+\bibitem[Yin et~al\mbox{.}(2023)]%
+        {ref26}
+\bibfield{author}{\bibinfo{person}{J. Yin} {et~al\mbox{.}}}
+  \bibinfo{year}{2023}\natexlab{}.
+\newblock \showarticletitle{Neoadjuvant adebrelimab in locally advanced
+  resectable esophageal squamous cell carcinoma: a phase 1b trial}.
+\newblock \bibinfo{journal}{\emph{Nature Medicine}}  \bibinfo{volume}{29}
+  (\bibinfo{year}{2023}), \bibinfo{pages}{2068--2078}.
+\newblock
+\href{https://doi.org/10.1038/s41591-023-02469-3}{doi:\nolinkurl{10.1038/s41591-023-02469-3}}
+
+
+\bibitem[Yun et~al\mbox{.}(2025)]%
+        {ref59}
+\bibfield{author}{\bibinfo{person}{P. Yun}, \bibinfo{person}{Z. Zhan},
+  \bibinfo{person}{Z. Wu}, \bibinfo{person}{Y. Rao}, \bibinfo{person}{K. Sun},
+  {and} \bibinfo{person}{L. Gong}.} \bibinfo{year}{2025}\natexlab{}.
+\newblock \showarticletitle{The added value of quantitative contrast-enhanced
+  CT parameters in distinguishing malignant from benign solid pulmonary
+  nodules}.
+\newblock \bibinfo{journal}{\emph{BMC Medical Imaging}} \bibinfo{volume}{25},
+  \bibinfo{number}{294} (\bibinfo{year}{2025}).
+\newblock
+\href{https://doi.org/10.1186/s12880-025-00528-2}{doi:\nolinkurl{10.1186/s12880-025-00528-2}}
+
+
+\bibitem[Zhang et~al\mbox{.}(2025b)]%
+        {ref35}
+\bibfield{author}{\bibinfo{person}{X. Zhang}, \bibinfo{person}{Y. Wang},
+  \bibinfo{person}{W. Li}, {and} \bibinfo{person}{J. Tan}.}
+  \bibinfo{year}{2025}\natexlab{b}.
+\newblock \showarticletitle{A Foundation Model for Lesion Segmentation on Brain
+  MRI With Mixture of Modality Experts}.
+\newblock \bibinfo{journal}{\emph{IEEE Transactions on Medical Imaging}}
+  \bibinfo{volume}{44}, \bibinfo{number}{2} (\bibinfo{year}{2025}),
+  \bibinfo{pages}{789--802}.
+\newblock
+\urldef\tempurl%
+\url{https://ieeexplore.ieee.org/document/10879789}
+\showURL{%
+\tempurl}
+
+
+\bibitem[Zhang et~al\mbox{.}(2025a)]%
+        {ref7}
+\bibfield{author}{\bibinfo{person}{Y. Zhang}, \bibinfo{person}{L. Li}, {and}
+  \bibinfo{person}{X. Wang}.} \bibinfo{year}{2025}\natexlab{a}.
+\newblock \showarticletitle{From Cas proteins to cutting-edge biosensors: A new
+  era in disease detection}.
+\newblock \bibinfo{journal}{\emph{Journal of Infection}} \bibinfo{volume}{90},
+  \bibinfo{number}{3} (\bibinfo{year}{2025}), \bibinfo{pages}{254--265}.
+\newblock
+\urldef\tempurl%
+\url{https://www.journalofinfection.com/article/S0163-4453(25)00120-3/fulltext}
+\showURL{%
+\tempurl}
+
+
+\bibitem[Zhang et~al\mbox{.}(2024)]%
+        {ref37}
+\bibfield{author}{\bibinfo{person}{Y. Zhang}, \bibinfo{person}{M. Li},
+  \bibinfo{person}{H. Wang}, {and} \bibinfo{person}{Q. Zhao}.}
+  \bibinfo{year}{2024}\natexlab{}.
+\newblock \showarticletitle{A Modality-Flexible Framework for Alzheimer's
+  Disease Diagnosis Following Clinical Routine}.
+\newblock \bibinfo{journal}{\emph{IEEE Journal of Biomedical and Health
+  Informatics}}  \bibinfo{volume}{29} (\bibinfo{year}{2024}).
+\newblock
+\urldef\tempurl%
+\url{https://ieeexplore.ieee.org/document/10702472}
+\showURL{%
+\tempurl}
+
+
+\bibitem[Zhou et~al\mbox{.}(2023)]%
+        {ref16}
+\bibfield{author}{\bibinfo{person}{Y. Zhou} {et~al\mbox{.}}}
+  \bibinfo{year}{2023}\natexlab{}.
+\newblock \bibinfo{title}{A foundation model for generalizable disease
+  detection from retinal images}.
+\newblock \bibinfo{howpublished}{Preprint, medRxiv}.
+\newblock
+\href{https://doi.org/10.1101/2023.12.23.24319548}{doi:\nolinkurl{10.1101/2023.12.23.24319548}}
+\newblock
+\shownote{Accessed: 2024-06-06}.
+
+
+\bibitem[Zins et~al\mbox{.}(2020a)]%
+        {ref48}
+\bibfield{author}{\bibinfo{person}{M. Zins}, \bibinfo{person}{I. Millet}, {and}
+  \bibinfo{person}{P. Taourel}.} \bibinfo{year}{2020}\natexlab{a}.
+\newblock \showarticletitle{Adhesive Small Bowel Obstruction: Predictive
+  Radiology to Guide Management Decisions}.
+\newblock \bibinfo{journal}{\emph{Radiology}} \bibinfo{volume}{296},
+  \bibinfo{number}{1} (\bibinfo{year}{2020}), \bibinfo{pages}{50--66}.
+\newblock
+\href{https://doi.org/10.1148/radiol.2020192234}{doi:\nolinkurl{10.1148/radiol.2020192234}}
+
+
+\bibitem[Zins et~al\mbox{.}(2020b)]%
+        {ref64}
+\bibfield{author}{\bibinfo{person}{M. Zins}, \bibinfo{person}{I. Millet}, {and}
+  \bibinfo{person}{P. Taourel}.} \bibinfo{year}{2020}\natexlab{b}.
+\newblock \showarticletitle{Adhesive Small Bowel Obstruction: Predictive
+  Radiology to Improve Patient Management}.
+\newblock \bibinfo{journal}{\emph{Radiology}} \bibinfo{volume}{296},
+  \bibinfo{number}{3} (\bibinfo{year}{2020}), \bibinfo{pages}{480--492}.
+\newblock
+\href{https://doi.org/10.1148/radiol.2020192234}{doi:\nolinkurl{10.1148/radiol.2020192234}}
+
+
+\end{thebibliography}

@@ -1,0 +1,11 @@
+python>=3.9
+crewai>=0.10.0          # Multi-agent workflow
+openai>=1.3.7           # OpenAI GPT-4.1/3.5
+google-generativeai     # Gemini (Google)
+anthropic               # Claude (Anthropic)
+serper                  # Web search (Serper API)
+pandas
+numpy
+python-dotenv
+requests
+# ...other packages as needed

@@ -1,0 +1,74 @@
+This is BibTeX, Version 0.99d (TeX Live 2025)
+Capacity: max_strings=200000, hash_size=200000, hash_prime=170003
+The top-level auxiliary file: final_paper_round3.aux
+The style file: ACM-Reference-Format.bst
+Reallocated singl_function (elt_size=4) to 100 items from 50.
+Reallocated singl_function (elt_size=4) to 100 items from 50.
+Reallocated wiz_functions (elt_size=4) to 6000 items from 3000.
+Database file #1: references.bib
+Warning--I didn't find a database entry for "privacy_tradeoff_study"
+Warning--I didn't find a database entry for "gan_evaluation2022"
+Warning--I didn't find a database entry for "vae_privacy_analysis"
+Warning--I didn't find a database entry for "goodfellow2014gan"
+Warning--I didn't find a database entry for "dp_gan_techniques"
+Warning--I didn't find a database entry for "kingma2014autoencoding"
+Warning--I didn't find a database entry for "bias_survey2023"
+Warning--I didn't find a database entry for "clinical_gan_application2023"
+Warning--I didn't find a database entry for "regulation_update2024"
+Reallocated singl_function (elt_size=4) to 100 items from 50.
+Reallocated glb_str_ptr (elt_size=4) to 20 items from 10.
+Reallocated global_strs (elt_size=200001) to 20 items from 10.
+Reallocated glb_str_end (elt_size=4) to 20 items from 10.
+Reallocated singl_function (elt_size=4) to 100 items from 50.
+Reallocated wiz_functions (elt_size=4) to 9000 items from 6000.
+Warning--no number and no volume in ref17
+Warning--page numbers missing in both pages and numpages fields in ref17
+Warning--no number and no volume in ref24
+Warning--page numbers missing in both pages and numpages fields in ref24
+Warning--page numbers missing in both pages and numpages fields in ref58
+Warning--page numbers missing in both pages and numpages fields in ref38
+Warning--page numbers missing in both pages and numpages fields in ref60
+Warning--page numbers missing in both pages and numpages fields in ref59
+Warning--page numbers missing in both pages and numpages fields in ref37
+You've used 65 entries,
+            6056 wiz_defined-function locations,
+            1916 strings with 33620 characters,
+and the built_in function-call counts, 80426 in all, are:
+= -- 12490
+> -- 2671
+< -- 0
++ -- 921
+- -- 908
+* -- 5796
+:= -- 7385
+add.period$ -- 331
+call.type$ -- 65
+change.case$ -- 515
+chr.to.int$ -- 63
+cite$ -- 74
+duplicate$ -- 6328
+empty$ -- 4446
+format.name$ -- 1114
+if$ -- 20880
+int.to.chr$ -- 4
+int.to.str$ -- 1
+missing$ -- 236
+newline$ -- 735
+num.names$ -- 453
+pop$ -- 2194
+preamble$ -- 1
+purify$ -- 1031
+quote$ -- 0
+skip$ -- 2246
+stack$ -- 0
+substring$ -- 5865
+swap$ -- 730
+text.length$ -- 0
+text.prefix$ -- 0
+top$ -- 0
+type$ -- 1118
+warning$ -- 9
+while$ -- 380
+width$ -- 0
+write$ -- 1436
+(There were 18 warnings)
